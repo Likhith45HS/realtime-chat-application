@@ -1,0 +1,25 @@
+# Maven
+/target/
+/.m2/
+.m2/
+
+# Logs
+*.log
+
+# IDE
+/.idea/
+*.iml
+/.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local runtime / data
+data/
+*.db
+*.mv.db
+*.lock.db
+
+# Spring Boot
+spring.log

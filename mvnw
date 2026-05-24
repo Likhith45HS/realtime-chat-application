@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -e
+
+MAVEN_PROJECTBASEDIR=$(cd "$(dirname "$0")" && pwd -P)
+exec java -cp "$MAVEN_PROJECTBASEDIR/.mvn/wrapper/maven-wrapper.jar" -Dmaven.multiModuleProjectDirectory="$MAVEN_PROJECTBASEDIR" org.apache.maven.wrapper.MavenWrapperMain "$@"
